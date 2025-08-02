@@ -1,11 +1,11 @@
 # NeoCode
 
-[![Feature Requests](https://img.shields.io/github/issues/your-username/neocode/feature-request.svg)](https://github.com/your-username/neocode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
-[![Bugs](https://img.shields.io/github/issues/your-username/neocode/bug.svg)](https://github.com/your-username/neocode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
+[![Feature Requests](https://img.shields.io/github/issues/Subhankar-Patra1/NeoCode-IDE/feature-request.svg)](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
+[![Bugs](https://img.shields.io/github/issues/Subhankar-Patra1/NeoCode-IDE/bug.svg)](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
 
 ## The Repository
 
-This repository is a community-driven fork of the original VS Code project, with all Microsoft branding and proprietary elements removed. We develop this modern code editor together with the community, focusing on providing a clean, fast, and unbranded alternative to VS Code. This source code is available to everyone under the standard [MIT license](https://github.com/your-username/neocode/blob/main/LICENSE.txt).
+This repository is a community-driven fork of the original VS Code project, with all Microsoft branding and proprietary elements removed. We develop this modern code editor together with the community, focusing on providing a clean, fast, and unbranded alternative to VS Code. This source code is available to everyone under the standard [MIT license](https://github.com/Subhankar-Patra1/NeoCode-IDE/blob/main/LICENSE.txt).
 
 ## NeoCode
 
@@ -18,7 +18,7 @@ This editor is built from the same proven codebase as VS Code but without any Mi
 To build NeoCode from source:
 
 1. **Prerequisites**: Node.js 18+, Python 3.x, Git, and platform-specific build tools
-2. **Clone**: `git clone https://github.com/your-username/neocode.git`
+2. **Clone**: `git clone https://github.com/Subhankar-Patra1/NeoCode-IDE.git`
 3. **Install**: `npm install`
 4. **Build**: `npm run compile`
 5. **Run**: `./scripts/code.sh` (Linux/macOS) or `./scripts/code.bat` (Windows)
@@ -29,8 +29,8 @@ For detailed build instructions, see [BUILD.md](BUILD.md).
 
 There are many ways in which you can participate in this project, for example:
 
-* [Submit bugs and feature requests](https://github.com/your-username/neocode/issues), and help us verify as they are checked in
-* Review [source code changes](https://github.com/your-username/neocode/pulls)
+* [Submit bugs and feature requests](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues), and help us verify as they are checked in
+* Review [source code changes](https://github.com/Subhankar-Patra1/NeoCode-IDE/pulls)
 * Review the documentation and make pull requests for anything from typos to additional and new content
 
 If you are interested in fixing issues and contributing directly to the code base, please follow these guidelines:
@@ -44,7 +44,7 @@ If you are interested in fixing issues and contributing directly to the code bas
 ## Feedback
 
 * [Request a new feature](CONTRIBUTING.md)
-* [File an issue](https://github.com/your-username/neocode/issues)
+* [File an issue](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues)
 * Connect with the community through GitHub Discussions
 * Contribute to the project by submitting pull requests
 

@@ -46,7 +46,7 @@ launch-neocode.bat     # Windows
 1. Go to GitHub and create a new repository named `neocode`
 2. Add your remote:
    ```bash
-   git remote add origin https://github.com/YOUR-USERNAME/neocode.git
+   git remote add origin https://github.com/Subhankar-Patra1/NeoCode-IDE.git
    ```
 3. Push your code:
    ```bash
@@ -54,7 +54,7 @@ launch-neocode.bat     # Windows
    ```
 
 ### 3. Update URLs (Important!)
-Replace `your-username` with your actual GitHub username in:
+URLs have been updated to point to your repository at:
 - `package.json`
 - `product.json`
 - `README.md`
@@ -151,9 +151,9 @@ npm run gulp -- vscode-darwin-x64
 
 ## 📞 Support
 
-- 🐛 [Report bugs](https://github.com/YOUR-USERNAME/neocode/issues)
-- 💡 [Request features](https://github.com/YOUR-USERNAME/neocode/issues)
-- 💬 [Join discussions](https://github.com/YOUR-USERNAME/neocode/discussions)
+- 🐛 [Report bugs](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues)
+- 💡 [Request features](https://github.com/Subhankar-Patra1/NeoCode-IDE/issues)
+- 💬 [Join discussions](https://github.com/Subhankar-Patra1/NeoCode-IDE/discussions)
 
 ---
 

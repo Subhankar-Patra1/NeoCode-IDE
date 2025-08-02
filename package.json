@@ -224,10 +224,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/neocode.git"
+    "url": "https://github.com/Subhankar-Patra1/NeoCode-IDE.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/neocode/issues"
+    "url": "https://github.com/Subhankar-Patra1/NeoCode-IDE/issues"
   },
   "optionalDependencies": {
     "windows-foreground-love": "0.5.0"

@@ -27,8 +27,8 @@ This guide will help you build NeoCode from source.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/neocode.git
-cd neocode
+git clone https://github.com/Subhankar-Patra1/NeoCode-IDE.git
+cd NeoCode-IDE
 ```
 
 2. Install dependencies:
